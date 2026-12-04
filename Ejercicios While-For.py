@@ -62,7 +62,22 @@ print("Retiros realizados:", retiros)'''
 for temperatura in 22, 24, 21, 25:
     print("Temperatura:", temperatura)
     suma = suma + temperatura
-
 print("Temperatura promedio:", suma / 4)'''
+
+
+#Ejercicio 2 FOR
+
+'''total = 0
+
+for precio in 25000, 18000, 42000, 15000, 30000:
+    if precio >= 30000:
+        precio_final = precio * 0.9
+    else:
+        precio_final = precio
+
+    print("Precio original:", precio, "-> Precio final:", precio_final)
+    total = total + precio_final
+
+print("Total a pagar:", total)'''
 
 
