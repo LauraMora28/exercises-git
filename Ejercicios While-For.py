@@ -93,7 +93,30 @@ promedio = total / 7
 print("Consumo total:", total, "litros")
 print("Promedio diario:", promedio, "litros")
 print("Días que superaron los 450 litros:", dias_exceso)'''
-
 print("Total a pagar:", total)'''
+
+#Ejercicio 4 FOR
+
+'''categorias = ["Transporte", "Alimentación", "Alojamiento", "Actividades"]
+valores = [180000, 240000, 450000, 160000]
+
+total = 0
+mayor = 0
+categoria_mayor = 0
+posicion = 0
+
+for valor in valores:
+    print(categorias[posicion], ": $", valor)
+    total = total + valor
+
+    if valor > mayor:
+        mayor = valor
+        categoria_mayor = categorias[posicion]
+
+    posicion = posicion + 1
+
+print("Total de gastos: $", total)
+print("Categoría con mayor gasto:", categoria_mayor, "($", mayor, ")")'''
+
 
 
