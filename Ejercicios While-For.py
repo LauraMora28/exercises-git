@@ -33,3 +33,23 @@ print("Suma:", suma)
 
 if contador > 0:
     print("Promedio:", suma / contador)'''
+
+#Ejercicio 4 WHILE
+
+'''saldo = 1000000
+retiros = 0
+
+retiro = int(input("Valor a retirar (0 para terminar): "))
+
+while retiro != 0:
+    if saldo - retiro >= 50000:
+        saldo = saldo - retiro
+        retiros = retiros + 1
+        print("Retiro realizado.")
+    else:
+        print("Retiro rechazado: el saldo no puede quedar por debajo de $50.000.")
+
+    retiro = int(input("Valor a retirar (0 para terminar): "))
+
+print("Saldo final:", saldo)
+print("Retiros realizados:", retiros)'''
