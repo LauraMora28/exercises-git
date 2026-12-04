@@ -53,3 +53,16 @@ while retiro != 0:
 
 print("Saldo final:", saldo)
 print("Retiros realizados:", retiros)'''
+
+
+#Ejercicio 1 FOR
+
+''''suma = 0
+
+for temperatura in 22, 24, 21, 25:
+    print("Temperatura:", temperatura)
+    suma = suma + temperatura
+
+print("Temperatura promedio:", suma / 4)'''
+
+
