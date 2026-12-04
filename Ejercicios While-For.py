@@ -78,6 +78,22 @@ for precio in 25000, 18000, 42000, 15000, 30000:
     print("Precio original:", precio, "-> Precio final:", precio_final)
     total = total + precio_final
 
+#Ejercicio 3 FOR
+    
+'''total = 0
+dias_exceso = 0
+
+for consumo in 420, 380, 450, 500, 390, 410, 460:
+    total = total + consumo
+    if consumo > 450:
+        dias_exceso = dias_exceso + 1
+
+promedio = total / 7
+
+print("Consumo total:", total, "litros")
+print("Promedio diario:", promedio, "litros")
+print("Días que superaron los 450 litros:", dias_exceso)'''
+
 print("Total a pagar:", total)'''
 
 
