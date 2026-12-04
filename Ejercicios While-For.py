@@ -1,0 +1,35 @@
+# Ejercicio 1 WHILE
+'''
+ahorro = 250000
+ahorro_mensual = 150000
+mes = 0
+while ahorro <= 1200000:
+    mes = mes+1
+    ahorro = ahorro + ahorro_mensual
+print("Haz logrado tu objetivo en: ", mes) 
+'''
+#   Ejercicio 2 WHILE
+'''presupuesto = 300000
+acumulador = 0
+while presupuesto > 0:
+    gastos =int(input("¿Cuanto dinero necesitas? "))
+    presupuesto = presupuesto - gastos
+    acumulador = acumulador + gastos
+    print("Dinero restante: ", presupuesto )
+print("Total de cuanto gastaste: ", acumulador)'''
+
+#Ejercicio 3 WHILE
+'''suma = 0
+contador = 0
+calificacion = int(input("Calificación (1-5, 0 para terminar): "))
+
+while calificacion != 0:
+    suma = suma + calificacion
+    contador = contador + 1
+    calificacion = int(input("Calificación (1-5, 0 para terminar): "))
+
+print("Clientes encuestados:", contador)
+print("Suma:", suma)
+
+if contador > 0:
+    print("Promedio:", suma / contador)'''
